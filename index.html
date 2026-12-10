@@ -1,50 +1,134 @@
-<!doctype html>
-<html lang="en">
 
+<!DOCTYPE html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <title>Document</title>
+    <meta charset="UTF-8">
+    <title>Prácticas de Desarrollo Web</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f3f0fa;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #39324d;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7563a8, #a795cf);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-bottom: 5px solid #d5c9ed;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 40px;
+            margin: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        section {
+            background-color: white;
+            width: 80%;
+            margin: 35px auto;
+            padding: 25px 30px;
+            border-radius: 15px;
+            border: 1px solid #e3dcf1;
+            box-shadow: 0 5px 15px rgba(88, 70, 130, 0.10);
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-4px);
+        }
+
+        section h1 {
+            color: #7563a8;
+            font-family: Georgia, serif;
+            font-size: 28px;
+            border-bottom: 2px solid #e7e0f2;
+            padding-bottom: 12px;
+        }
+
+        a {
+            display: inline-block;
+            margin: 10px 8px 5px 0;
+            padding: 12px 22px;
+            background-color: #8875b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background-color: #5e4c91;
+            transform: scale(1.04);
+        }
+
+        footer {
+            background-color: #39324d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer h3 {
+            color: #d5c9ed;
+            margin-bottom: 8px;
+        }
+
+        footer h5 {
+            margin-top: 0;
+            font-weight: normal;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                width: 90%;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <header class="container-fluid p-5 bg-success text-white text-center">
-        <h1>Ejercicios de Arreglos</h1>
+
+    <header>
+        <h1>♡ Bitácora de Prácticas Web ♡</h1>
+        <p>Bienvenido a mi pequeño rincón de desarrollo web.</p>
     </header>
-    <div class="container p-5 my-5 border text-center text-success">
-        <h4>Captura las temperaturas de la semana para saber el promedio</h4>
-        <button class="btn btn-secondary" onclick="captura() ">Captura temperaturas</button>
-        <button class="btn btn-success" onclick="promedio()">Mostrar promedio </button>
 
-        <p id="minima"></p>
-        <p id="maxima"></p>
-        <p id="promedio"></p>
-    </div>
-    <div class="container p-5 my-5 border text-center text-success">
-        <h3>Dibujar Número 8</h3>
-        <button class="btn btn-secondary" onclick="dibujarOcho()">
-            Dibujar
-        </button>
-        <div id="resultadoOcho" class="text-center"></div>
-    </div>
-    <div class="container p-5 my-5 border text-center text-success">
-        <h3>Gestión de Alumnos</h3>
-        <button class="btn btn-secondary" onclick="gestionarAlumnos()">
-            Iniciar 
-        </button>
-        <div id="resultadoAlumnos" class="text-center"></div>
-    </div>
+    <section>
+        <h1>★ Actividades de Recuperación</h1>
 
-    <div class="container p-5 my-5 border text-center text-success">
-        <h3>Agenda de la semana </h3>
-        <button class="btn btn-secondary" onclick="agenda_definicion()">
-            Iniciar
-        </button>
-        <div id="impAgenda" class="text-center"></div>
-    </div>
+        <a href="recuperacion/practicas/lokiron.html">
+            Ver Actividad de Bootstrap ♡
+        </a>
 
-    <script src="js/arreglos.js"></script>
+        <a href="recuperacion/practica 2/pasteles.html">
+            Ver Actividad de CSS ♡
+        </a>
+    </section>
+
+    <footer>
+        <h3>Alejandra Astrid Nicasio Mojica</h3>
+        <h5>25002682@alumnos.utleon.edu.mx</h5>
+    </footer>
+
 </body>
-
 </html>
