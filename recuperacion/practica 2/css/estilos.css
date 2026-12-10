@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff6ec;
+}
+
+.contenedor {
+  display: flex;
+  max-width: 900px;
+  margin: auto;
+  border: 1px solid #5a3a2e;
+}
+
+nav {
+  width: 130px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8c8d8;
+}
+
+nav a {
+  padding: 20px 10px;
+  text-align: center;
+  color: #5a3a2e;
+  text-decoration: none;
+  border-bottom: 1px solid #5a3a2e;
+}
+
+main {
+  flex: 1;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #5a3a2e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #5a3a2e;
+  padding: 6px;
+  text-align: center;
+}
+
+.medio {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+form {
+  flex: 1;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+}
+
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 10px;
+}
+
+.imagenes {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.imagenes img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #5a3a2e;
+}
+
+footer img {
+  width: 40px;
+  height: 40px;
+}

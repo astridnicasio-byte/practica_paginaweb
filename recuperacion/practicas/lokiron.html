@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <title>Loki y Ron</title>
+</head>
+
+<body>
+
+    <header class="bg-info text-dark py-4 shadow" id="Inicio">
+        <h1 class="text-center fw-bold m-0">Loki y Ron</h1>
+    </header>
+
+    <main class="container py-4">
+
+        <section id="slider" class="rounded-4 overflow-hidden shadow border border-info-subtle">
+            <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="ratio ratio-16x9">
+                            <img src="img/ronciyloki1.jpeg" alt="Loki y Ron" class="object-fit-cover">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="ratio ratio-16x9">
+                            <img src="img/loki1.jpeg" alt="Loki" class="object-fit-cover">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="ratio ratio-16x9">
+                            <img src="img/ronci.jpeg" alt="Ron" class="object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <nav class="navbar navbar-expand-sm bg-dark rounded-4 shadow border border-info-subtle mt-4 px-2">
+            <div class="container-fluid">
+                <a class="navbar-brand text-info fw-bold" href="#">Instagram / TikTok</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#sec1">Historia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sec2">Perfiles</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sec3">Saludo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sec4">Paseo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sec5">Cuidados</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="bg-body-tertiary rounded-4 shadow border border-info-subtle p-4 mt-5" id="sec1">
+            <h2 class="text-center text-info mb-4">Historia de Loki y Ron</h2>
+            <div class="row align-items-center">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <img src="img/ronciyloki2.jpeg" class="img-fluid rounded-4 shadow" alt="Loki y Ron">
+                </div>
+                <div class="col-md-8">
+                    <p><strong class="text-info">Nombres:</strong> Loki y Ron</p>
+                    <p><strong class="text-info">Raza:</strong> Schnauzer</p>
+                    <p><strong class="text-info">Personalidad:</strong> Juguetones, cariñosos y muy atentos</p>
+                    <p><strong class="text-info">Pasatiempo favorito:</strong> Salir a pasear y pedir premios</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec2" class="mt-5">
+            <h2 class="text-center text-info mb-4">Conócelos</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <div class="col">
+                    <article class="card h-100 rounded-4 shadow border-info-subtle overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/loki2.jpeg" alt="Loki" class="object-fit-cover">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title text-info">Loki</h4>
+                            <p class="card-text fst-italic">Schnauzer</p>
+                            <p class="card-text">Es el más curioso y rápido de los dos.</p>
+                            <p class="card-text">Siempre está atento a cualquier ruido en la casa.</p>
+                            <p class="card-text">Le encanta jugar con sus pelotas y correr.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#sec3" class="btn btn-info rounded-pill px-4">Mandar saludo</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 rounded-4 shadow border-info-subtle overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/ronci2.jpeg" alt="Ron" class="object-fit-cover">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title text-info">Ron</h4>
+                            <p class="card-text fst-italic">Schnauzer</p>
+                            <p class="card-text">Es muy noble, tranquilo y súper cariñoso.</p>
+                            <p class="card-text">Le fascina que le rasquen las orejas y la pancita.</p>
+                            <p class="card-text">Es el mejor compañero para descansar en la tarde.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#sec3" class="btn btn-info rounded-pill px-4">Mandar saludo</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 rounded-4 shadow border-info-subtle overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="img/ronciiiilokiii.jpeg" alt="Loki y Ron" class="object-fit-cover">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title text-info">Sus Favoritos</h4>
+                            <p class="card-text fst-italic">Rutina diaria</p>
+                            <p class="card-text">Caminatas por la tarde en el parque.</p>
+                            <p class="card-text">Jugar con cuerdas, peluches y premios.</p>
+                            <p class="card-text">Dormir la siesta después de jugar.</p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-body-tertiary rounded-4 shadow border border-info-subtle p-4 mt-5" id="sec3">
+            <h2 class="text-center text-info mb-4">Déjales un saludo</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Tu Nombre:</label>
+                    <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre" name="nombre">
+                </div>
+                <div class="mb-3">
+                    <label for="favorito" class="form-label">¿Para quién es el saludo?</label>
+                    <input type="text" class="form-control" id="favorito" placeholder="Loki, Ron o los dos"
+                        name="favorito">
+                </div>
+                <div class="mb-3">
+                    <label for="comentario" class="form-label">Mensaje:</label>
+                    <textarea class="form-control" rows="3" id="comentario" name="comentario"></textarea>
+                </div>
+                <button type="submit" class="btn btn-info rounded-pill px-4">Enviar</button>
+            </form>
+        </section>
+
+        <section class="bg-body-tertiary rounded-4 shadow border border-info-subtle p-4 mt-5 text-center" id="sec4">
+            <h2 class="text-info">Invítalos a pasear</h2>
+            <p>Si quieres agendar un paseo o juego con Loki y Ron, abre el formulario aquí.</p>
+            <button type="button" class="btn btn-info rounded-pill px-4" data-bs-toggle="modal"
+                data-bs-target="#myModal">
+                Agendar Paseo
+            </button>
+
+            <div class="modal" id="myModal">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content rounded-4 text-start">
+
+                        <div class="modal-header">
+                            <h4 class="modal-title text-info">Agendar Paseo</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <div class="modal-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="dueno" class="form-label">Tu Nombre:</label>
+                                    <input type="text" class="form-control" id="dueno" placeholder="Escribe tu nombre">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mascota" class="form-label">Nombre de tu perrito:</label>
+                                    <input type="text" class="form-control" id="mascota"
+                                        placeholder="Nombre de tu mascota">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="fecha" class="form-label">Fecha:</label>
+                                    <input type="date" class="form-control" id="fecha">
+                                </div>
+                                <button type="submit" class="btn btn-info rounded-pill px-4">Guardar</button>
+                            </form>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-danger rounded-pill"
+                                data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-body-tertiary rounded-4 shadow border border-info-subtle p-4 mt-5 text-center" id="sec5">
+            <h2 class="text-info">Cuidados Schnauzer</h2>
+            <p>Los schnauzer necesitan cepillado constante en su barba y patitas, paseos diarios
+                para gastar energía, agua fresca y mucho cariño de su familia.</p>
+            <p class="fw-bold">Rutina:</p>
+            <a href="#Inicio" class="btn btn-outline-info rounded-pill m-1">Cepillado</a>
+            <a href="#Inicio" class="btn btn-outline-info rounded-pill m-1">Paseos diarios</a>
+            <a href="#Inicio" class="btn btn-outline-info rounded-pill m-1">Premios y juegos</a>
+        </section>
+
+    </main>
+
+    <footer class="bg-info text-dark text-center py-3 mt-4">
+        Astrid Nicasio - Loki y Ron
+        <a href="#Inicio" class="text-dark ms-2 align-middle">
+            <span class="material-symbols-outlined">arrow_upward</span>
+        </a>
+    </footer>
+
+</body>
+
+</html>
